@@ -1,0 +1,72 @@
+{
+  "title": "Choose the Hermes visual world",
+  "question": "The proposed world treats each conversation as a working recording. Keep it, take an alternate, or re-roll.",
+  "options": [
+    {
+      "id": "assigned",
+      "label": "Working Tape",
+      "kicker": "PROPOSED DIRECTION",
+      "lineage": "reel-to-reel edit suites and studio cue sheets",
+      "thesis": "A conversation is a durable working recording, with agent actions marked as cues rather than piled into chat bubbles.",
+      "palette": ["#161816", "#dedbd0", "#9b4d32", "#d64b32", "#777a72"],
+      "materials": ["blackened aluminum", "oxide tape", "paper cue labels"],
+      "viewport": "Labeled session reels form a narrow rail, the transcript runs as an open two-track tape, and a low transport deck holds the composer and one red send control.",
+      "risk": "The recording metaphor becomes costume if tape cues stop mapping to real conversation state.",
+      "sketch": ".impeccable/sketches/working-tape.png"
+    },
+    {
+      "id": "orienteering",
+      "label": "Route Sheet",
+      "kicker": "DEALT ALTERNATE",
+      "lineage": "orienteering maps and coded control descriptions",
+      "thesis": "Hermes work becomes a route through fixed context, with active intent drawn as a purple course over the terrain.",
+      "case": "Strong task-state mapping, but the terrain metaphor makes ordinary conversation less immediate than Working Tape.",
+      "palette": ["#f4f3e8", "#596d45", "#7d5134", "#315fa2", "#b43aa7"],
+      "materials": ["map stock", "overprint ink", "control punch marks"],
+      "viewport": "The transcript follows a numbered course down a context map; tool actions sit in a precise legend and the active prompt is the next control.",
+      "risk": "Dense cartographic notation may ask users to decode the interface before they can simply chat.",
+      "sketch": ".impeccable/sketches/route-sheet.png",
+      "hero": "https://impeccable.style/worlds/cards/notation-diagram-systems-orienteering-map-hero.webp"
+    },
+    {
+      "id": "hardware-bench",
+      "label": "Hardware Bench",
+      "kicker": "DEALT ALTERNATE",
+      "lineage": "creator control surfaces and studio desk instruments",
+      "thesis": "Hermes is a tactile work instrument: every mode has a clear key, every value a knob, and one orange action commits.",
+      "case": "Excellent audience fit and control clarity, but the key grid competes with long-form reading and weakens the conversation itself.",
+      "palette": ["#242624", "#dad5c5", "#aaa395", "#ed5b2a", "#d89a3a"],
+      "materials": ["gunmetal chassis", "dye-sub keycaps", "amber status glass"],
+      "viewport": "A generous transcript sits above a physical control row; sessions and tools become whole key units around one unmistakable orange send key.",
+      "risk": "The interface can feel like a control-panel demo instead of a place for sustained conversation.",
+      "sketch": ".impeccable/sketches/hardware-bench.png",
+      "hero": "https://impeccable.style/worlds/cards/design-canon-creator-hardware-bench-hero.webp"
+    },
+    {
+      "id": "ascii-signal",
+      "label": "Glyph Signal",
+      "kicker": "DEALT ALTERNATE",
+      "lineage": "live scenes rendered as character-density fields",
+      "thesis": "Agent activity resolves from one living character grid, becoming readable text wherever attention lands.",
+      "case": "Recognizable to technical users, but fuses poorly because it collapses toward the neon-terminal category rut the brief rejects.",
+      "palette": ["#0b100d", "#89b98c", "#d4e6c9", "#405a45"],
+      "materials": ["phosphor characters", "fixed glyph grid", "scan-line cadence"],
+      "viewport": "The entire window is a strict glyph field with transcript, sessions, and live work separated only by density and ruled character blocks.",
+      "risk": "A single monospace field reduces reading comfort and makes hierarchy depend too heavily on styling tricks.",
+      "sketch": ".impeccable/sketches/glyph-signal.png",
+      "hero": "https://impeccable.style/worlds/cards/medium-native-ascii-live-scene-render-hero.webp"
+    }
+  ],
+  "reroll": true,
+  "canon": true,
+  "canonCard": {
+    "label": "The category standard",
+    "thesis": "A familiar sidebar, centered message bubbles, and rounded composer, executed with rigorous typography and states.",
+    "viewport": "Conversation history sits left, a centered bubble transcript fills the page, and a floating prompt field anchors the bottom.",
+    "risk": "Immediately familiar, but nearly indistinguishable from every other AI chat product.",
+    "palette": ["#f7f7f5", "#20211f", "#e8e8e4", "#4f6f59"],
+    "materials": ["flat application canvas", "soft bordered panels", "quiet semantic color"],
+    "sketch": ".impeccable/sketches/category-standard.png"
+  },
+  "steer": true
+}

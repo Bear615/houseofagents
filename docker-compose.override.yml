@@ -1,0 +1,9 @@
+# The dashboard and gateway exchange PID-based health state through the shared
+# ~/.hermes volume. Host PID namespaces let the separate official Compose
+# services validate each other's process IDs.
+services:
+  gateway:
+    pid: host
+
+  dashboard:
+    pid: host

@@ -1,0 +1,212 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-08-08T20:07:58Z",
+  "title": "Design System: Hermes Working Tape",
+  "extensions": {
+    "colorMeta": {
+      "commit-red": {
+        "role": "primary",
+        "displayName": "Commit Red",
+        "canonical": "#b83d29",
+        "tonalRamp": ["#32130f", "#542017", "#78291d", "#9c3423", "#b83d29", "#d66049", "#e9a291", "#f8e4de"]
+      },
+      "oxide-cue": {
+        "role": "secondary",
+        "displayName": "Oxide Cue",
+        "canonical": "#8e462f",
+        "tonalRamp": ["#2d1710", "#4d2519", "#672f20", "#8e462f", "#aa624b", "#c98d79", "#e2bcae", "#f5e7e1"]
+      },
+      "warm-bone": {
+        "role": "neutral",
+        "displayName": "Warm Bone",
+        "canonical": "#dedbd0",
+        "tonalRamp": ["#24231f", "#45433c", "#68655b", "#8d897d", "#b2ada1", "#cec9bd", "#dedbd0", "#f4f1e8"]
+      },
+      "blackened-aluminum": {
+        "role": "neutral",
+        "displayName": "Blackened Aluminum",
+        "canonical": "#171916",
+        "tonalRamp": ["#0e100f", "#171916", "#242722", "#353832", "#51554d", "#797c74", "#b9b7ae", "#ece9df"]
+      },
+      "success-lamp": {
+        "role": "tertiary",
+        "displayName": "Success Lamp",
+        "canonical": "#66b577",
+        "tonalRamp": ["#142b19", "#21462a", "#32663e", "#478b56", "#66b577", "#8ecb9a", "#b9dfc0", "#e6f4e9"]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Instrument Display",
+        "purpose": "Rare orientation statements and empty-state headlines."
+      },
+      "headline": {
+        "displayName": "Recording Headline",
+        "purpose": "Conversation and protected-focus titles."
+      },
+      "body": {
+        "displayName": "Master Track Body",
+        "purpose": "Long-form conversation and explanatory content."
+      },
+      "label": {
+        "displayName": "Control Label",
+        "purpose": "Compact uppercase operational metadata."
+      }
+    },
+    "shadows": [
+      {
+        "name": "frame-seam",
+        "value": "0 3px 12px rgba(0,0,0,0.34)",
+        "purpose": "Separates the top instrument bar from the workspace."
+      },
+      {
+        "name": "raised-control",
+        "value": "0 2px 5px rgba(0,0,0,0.24)",
+        "purpose": "Supplies restrained tactile key travel."
+      },
+      {
+        "name": "active-case",
+        "value": "0 4px 11px rgba(0,0,0,0.34)",
+        "purpose": "Lifts the selected session case."
+      },
+      {
+        "name": "docked-composer",
+        "value": "0 -5px 18px rgba(0,0,0,0.24)",
+        "purpose": "Separates composition from the scrolling transcript."
+      },
+      {
+        "name": "protected-focus",
+        "value": "0 20px 68px rgba(0,0,0,0.52)",
+        "purpose": "Reserved for the command dialog."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-spool",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Session settling, sheet movement, and authored state changes."
+      },
+      {
+        "name": "control-travel",
+        "value": "180ms cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Tactile controls and session selection."
+      },
+      {
+        "name": "message-spool",
+        "value": "460ms cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "One-time reveal for a newly recorded turn."
+      },
+      {
+        "name": "mobile-sheet",
+        "value": "260ms cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "The recordings sheet settling into view."
+      }
+    ],
+    "breakpoints": [
+      { "name": "rail-tight", "value": "1120px" },
+      { "name": "mobile-sheet", "value": "900px" },
+      { "name": "compact-controls", "value": "640px" },
+      { "name": "narrow-phone", "value": "400px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Commit Button",
+      "kind": "button",
+      "refersTo": "button-commit",
+      "description": "The one action that advances the conversation.",
+      "html": "<button class=\"ds-commit\">SEND <svg aria-hidden=\"true\" viewBox=\"0 0 24 24\"><path d=\"m5 12 13-7-4.5 14-2.2-5.3L5 12Z\"/><path d=\"m11.3 13.7 3.5-3.5\"/></svg></button>",
+      "css": ".ds-commit{display:inline-flex;align-items:center;justify-content:center;gap:9px;height:50px;padding:0 18px;background:#b83d29;color:#ece9df;border:1px solid #e16c55;border-radius:3px;font-family:'Barlow Condensed',sans-serif;font-size:.88rem;font-weight:600;letter-spacing:.075em;text-transform:uppercase;box-shadow:0 4px 9px rgba(0,0,0,.34);transition:background 180ms cubic-bezier(.16,1,.3,1),transform 180ms cubic-bezier(.16,1,.3,1),box-shadow 180ms cubic-bezier(.16,1,.3,1)}.ds-commit svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.65}.ds-commit:hover{background:#cd4932}.ds-commit:focus-visible{outline:2px solid #df7657;outline-offset:3px}.ds-commit:active{transform:translateY(2px);box-shadow:0 1px 3px rgba(0,0,0,.36)}"
+    },
+    {
+      "name": "Surface Button",
+      "kind": "button",
+      "refersTo": "button-surface",
+      "description": "A light tactile key for navigation and creation actions.",
+      "html": "<button class=\"ds-surface\">NEW RECORDING</button>",
+      "css": ".ds-surface{min-height:42px;padding:9px 12px;background:#dedbd0;color:#1c1e1b;border:1px solid #ece9df;border-radius:3px;font-family:'Barlow Condensed',sans-serif;font-size:.92rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;box-shadow:0 3px 8px rgba(0,0,0,.28);transition:background 180ms cubic-bezier(.16,1,.3,1),transform 180ms cubic-bezier(.16,1,.3,1)}.ds-surface:hover{background:#ece9df}.ds-surface:focus-visible{outline:2px solid #df7657;outline-offset:3px}.ds-surface:active{transform:translateY(2px);box-shadow:0 1px 3px rgba(0,0,0,.3)}"
+    },
+    {
+      "name": "Composer Field",
+      "kind": "input",
+      "refersTo": "input-dark",
+      "description": "A bounded multiline field integrated into the transport deck.",
+      "html": "<textarea class=\"ds-composer\" rows=\"2\" placeholder=\"Ask Hermes to work on something…\"></textarea>",
+      "css": ".ds-composer{width:100%;min-height:50px;max-height:156px;resize:vertical;padding:13px 15px;background:#20231f;color:#ece9df;border:1px solid #4e514a;border-radius:3px;font-family:'Atkinson Hyperlegible','Segoe UI',sans-serif;font-size:.98rem;line-height:1.45;caret-color:#df7657;transition:border-color 160ms cubic-bezier(.16,1,.3,1),box-shadow 160ms cubic-bezier(.16,1,.3,1)}.ds-composer::placeholder{color:#9f9d94}.ds-composer:focus{outline:0;border-color:#df7657;box-shadow:0 3px 11px rgba(0,0,0,.28),0 0 0 1px #df7657}.ds-composer:disabled{opacity:.48}"
+    },
+    {
+      "name": "Session Case",
+      "kind": "nav",
+      "refersTo": "session-case",
+      "description": "A two-part recording label with index, title, and time.",
+      "html": "<button class=\"ds-case\"><span class=\"ds-case-index\">01</span><span class=\"ds-case-label\"><strong>Release checklist</strong><small>TODAY <time>10:24</time></small></span></button>",
+      "css": ".ds-case{display:grid;grid-template-columns:34px minmax(0,1fr);width:210px;min-height:62px;padding:0;overflow:hidden;background:#2a2b27;color:#1c1e1b;border:1px solid #b77a62;border-radius:3px;box-shadow:0 4px 11px rgba(0,0,0,.34);transform:translateX(4px);text-align:left;transition:transform 180ms cubic-bezier(.16,1,.3,1),box-shadow 180ms cubic-bezier(.16,1,.3,1)}.ds-case-index{display:grid;place-items:center;background:#672f20;color:#f0d8c9;font-family:'Barlow Condensed',sans-serif;font-size:.82rem;letter-spacing:.06em}.ds-case-label{display:grid;align-content:center;padding:9px 10px;background:#dedbd0}.ds-case-label strong{font-family:'Atkinson Hyperlegible',sans-serif;font-size:.92rem}.ds-case-label small{display:flex;justify-content:space-between;margin-top:6px;color:#5d5d55;font-family:'Barlow Condensed',sans-serif;font-size:.65rem;letter-spacing:.055em}.ds-case:focus-visible{outline:2px solid #df7657;outline-offset:3px}"
+    },
+    {
+      "name": "Evidence Cue",
+      "kind": "custom",
+      "description": "An inspectable tool trace anchored to its transcript position.",
+      "html": "<details class=\"ds-cue\"><summary><span aria-hidden=\"true\"></span><strong>Inspected release surfaces · 4 files</strong><time>00:00:18</time></summary><div>Sample tool trace remains attached to this response position.</div></details>",
+      "css": ".ds-cue{color:#1c1e1b;border-top:1px solid #9c9689;border-bottom:1px solid #9c9689;font-family:'Atkinson Hyperlegible',sans-serif}.ds-cue summary{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:10px;padding:10px 2px;cursor:pointer;list-style:none}.ds-cue summary>span{width:9px;height:9px;background:#8e462f;border-radius:50%}.ds-cue strong{font-size:.86rem}.ds-cue time{color:#5d5d55;font-family:monospace;font-size:.66rem}.ds-cue div{padding:2px 19px 16px;color:#5d5d55;font-size:.81rem}.ds-cue:focus-within{outline:2px solid #df7657;outline-offset:3px}"
+    },
+    {
+      "name": "Work Strip",
+      "kind": "custom",
+      "description": "A compact chronological read-plan-verify state line.",
+      "html": "<div class=\"ds-work\"><strong>WORK STATE</strong><ol><li><svg aria-hidden=\"true\" viewBox=\"0 0 16 16\"><path d=\"m3 8 3 3 7-7\"/></svg>READ</li><li><svg aria-hidden=\"true\" viewBox=\"0 0 16 16\"><path d=\"m3 8 3 3 7-7\"/></svg>PLAN</li><li><span class=\"ds-stage-dot\" aria-hidden=\"true\"></span>VERIFY</li></ol><span>Ready for your next prompt</span></div>",
+      "css": ".ds-work{display:grid;grid-template-columns:auto auto minmax(160px,1fr);align-items:center;min-height:43px;background:#d3cfc3;color:#5d5d55;border-bottom:1px solid #b5b0a3;font-family:'Barlow Condensed',sans-serif;font-size:.67rem;letter-spacing:.07em;text-transform:uppercase}.ds-work>strong{align-self:stretch;display:flex;align-items:center;padding:0 18px;background:#1c1e1b;color:#ece9df;font-weight:500}.ds-work ol{display:flex;gap:18px;margin:0;padding:0 18px;list-style:none;color:#405444}.ds-work li{display:flex;align-items:center;gap:5px}.ds-work li svg{width:13px;height:13px;fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.65}.ds-stage-dot{width:7px;height:7px;border-radius:50%;background:#8e462f}.ds-work>span{text-align:right;padding-right:18px;font-family:'Atkinson Hyperlegible',sans-serif;font-size:.75rem;letter-spacing:0;text-transform:none}.ds-work:focus-within{outline:2px solid #df7657;outline-offset:3px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Working Tape",
+    "overview": "Hermes treats a conversation as a durable recording in progress: readable content is the master track, operational state is cue notation, and consequential actions live on the surrounding transport deck. The system is tactile without imitating a photographed machine. Material comes from quiet, real texture fields; geometry, type, controls, and evidence remain crisp semantic interface elements.\n\nThe design is compact at its operational edges and generous where people read. It rejects generic AI-chat bubbles, floating glass cards, neon futurism, and decorative intelligence symbols. Personality comes from the recording grammar, compressed labeling, open transcript, and one unmistakable commit control.",
+    "keyCharacteristics": [
+      "A continuous warm reading field inside a dark, instrument-like frame.",
+      "Condensed control typography paired with highly legible conversation type.",
+      "Oxide cue notation for chronology and evidence; red reserved for commit actions.",
+      "Shallow seams and restrained material grain instead of ornamental effects.",
+      "Responsive reflow that preserves the transcript and docks operations to the edges."
+    ],
+    "rules": [
+      {
+        "name": "The One Red Key Rule",
+        "body": "Commit Red belongs to the action that advances the conversation; ordinary navigation and status never borrow it.",
+        "section": "colors"
+      },
+      {
+        "name": "The Continuous Sheet Rule",
+        "body": "Reading content stays on one warm field. Do not subdivide turns into differently colored bubbles or floating cards.",
+        "section": "colors"
+      },
+      {
+        "name": "The Two Voices Rule",
+        "body": "Condensed type names and operates; Hyperlegible type explains and converses.",
+        "section": "typography"
+      },
+      {
+        "name": "The Edge-Bound Operations Rule",
+        "body": "Navigation, status, and composition controls attach to the frame; the center remains a reading surface.",
+        "section": "layout"
+      },
+      {
+        "name": "The Matte Instrument Rule",
+        "body": "Use texture, seams, and small offset shadows; never use glow, glass, or reflection to imply sophistication.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do keep the transcript on one uninterrupted warm-bone reading surface.",
+      "Do reserve Commit Red for the action that advances or confirms work.",
+      "Do use the texture assets as continuous material fields while keeping all UI geometry semantic.",
+      "Do keep controls compact and transcript line length readable.",
+      "Do preserve keyboard focus, reduced-motion behavior, and the mobile modal boundary."
+    ],
+    "donts": [
+      "Don't turn messages, tool events, or navigation into a grid of rounded cards.",
+      "Don't add glass, neon glow, gradients, sparkles, robot mascots, or generic AI symbolism.",
+      "Don't use monospace for ordinary prose or decorative technical styling.",
+      "Don't rasterize labels, controls, rules, transcript copy, or icons into the material textures.",
+      "Don't scatter accent color across neutral controls; status and commit roles stay distinct."
+    ]
+  }
+}

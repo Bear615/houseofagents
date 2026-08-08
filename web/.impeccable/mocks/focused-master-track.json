@@ -1,0 +1,19 @@
+{
+  "approved": true,
+  "approval": "Delegated by the user's direct build request after the structured question tool and decision-page fallback were unavailable in the headless environment.",
+  "promptFile": "focused-master-track.prompt.txt",
+  "direction": "Working Tape",
+  "composition": "Focused Master Track",
+  "carryForward": [
+    "The transcript owns the viewport and stays free of message bubbles.",
+    "Sessions read as a narrow rack of labeled recordings.",
+    "Agent work is tied to exact transcript moments in a cue gutter.",
+    "The composer is a low transport deck with one unmistakable red commit action.",
+    "Blackened aluminum frames a warm-bone reading surface with oxide marks and restrained seams."
+  ],
+  "doNotLiteralize": [
+    "Do not reproduce a photographed machine or decorative reel mechanism.",
+    "Do not use handwritten text for essential labels.",
+    "Do not turn every datum into a counter or every control into a hardware key."
+  ]
+}
